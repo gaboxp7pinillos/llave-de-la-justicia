@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es" data-type="service">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Centro de Conciliación Llave de la Justicia · Lima</title>
+  <meta name="description" content="Estudio jurídico y centro de conciliación en Lima. Resolvemos conflictos familiares, civiles, laborales y comerciales con diálogo y acuerdos justos.">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#1b1a48">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Centro de Conciliación Llave de la Justicia · Lima">
+  <meta property="og:description" content="Resolvemos su conflicto con diálogo y un acuerdo justo. Estudio jurídico y centro de conciliación con sede en Lima.">
+  <link rel="icon" type="image/png" href="logo/icono-64.png">
+  <link rel="apple-touch-icon" href="logo/icono-ios-180.png">
+  <link rel="stylesheet" href="style.css">
+  <!-- Orden importante: datos.js primero; script.js se carga aquí para marcar <html> antes del primer pintado -->
+  <script src="datos.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <div id="inicio"></div>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <noscript>
+    <p class="noscript">Centro de Conciliación Llave de la Justicia, Lima. Esta página necesita JavaScript para mostrar su contenido.</p>
+  </noscript>
+
+  <!-- Barra de inicio -->
+  <header class="site-header">
+    <div class="progress" aria-hidden="true"></div>
+    <div class="wrap header__inner">
+      <a class="brand" href="#inicio" aria-label="Centro de Conciliación Llave de la Justicia, ir al inicio">
+        <img class="brand__logo" src="logo/logo-web.png" alt="" width="192" height="156">
+        <span class="brand__text">
+          <strong data-texto="centro.nombreCorto"></strong>
+          <small data-texto="centro.descriptor"></small>
+        </span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul data-lista="navegacion"></ul>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--wa btn--sm header__wa" href="#contacto" data-whatsapp aria-label="Escribir por WhatsApp">
+          <span data-icono="chat"></span><span class="header__wa-text">WhatsApp</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span data-icono="menu"></span><span class="menu-toggle__text">Menú</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- Portada -->
+    <section class="hero" id="portada" aria-labelledby="portada-titulo">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <span class="orn" data-hero></span>
+          <h1 id="portada-titulo" data-hero>
+            <span data-texto="portada.titulo1"></span>
+            <span class="hl" data-texto="portada.destacado"></span>
+            <span data-texto="portada.titulo2"></span>
+          </h1>
+          <p class="hero__lead" data-hero data-texto="portada.texto"></p>
+          <div class="hero__actions" data-hero>
+            <a class="btn btn--primary" href="#contacto" data-texto="portada.botonPrincipal"></a>
+            <a class="btn btn--wa" href="#contacto" data-whatsapp><span data-icono="chat"></span><span data-texto="portada.botonWhatsApp"></span></a>
+          </div>
+          <ul class="hero__facts" data-hero id="portada-datos"></ul>
+        </div>
+        <div class="carousel hero__carousel" data-carousel data-etiqueta="Servicios del centro" data-hero>
+          <div class="carousel__stage" id="portada-carrusel">
+            <button class="carousel__arrow carousel__arrow--prev" type="button" data-carousel-prev aria-label="Diapositiva anterior"><span data-icono="izq"></span></button>
+            <button class="carousel__arrow carousel__arrow--next" type="button" data-carousel-next aria-label="Diapositiva siguiente"><span data-icono="der"></span></button>
+          </div>
+          <div class="carousel__bar"><div class="carousel__dots"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja negra con el lema -->
+    <div class="band">
+      <div class="wrap band__inner" data-reveal>
+        <span class="orn orn--light"></span>
+        <p data-texto="portada.frase"></p>
+        <span class="orn orn--light"></span>
+      </div>
+    </div>
+
+    <!-- Servicios -->
+    <section class="section section--tint" id="servicios" aria-labelledby="servicios-titulo">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <span class="orn"></span>
+          <h2 id="servicios-titulo" data-texto="servicios.titulo"></h2>
+          <p data-texto="servicios.intro"></p>
+        </div>
+        <ul class="svc-cards" id="lista-servicios"></ul>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="section section--navy" id="como-funciona" aria-labelledby="pasos-titulo">
+      <div class="wrap steps-split">
+        <div>
+          <div class="section__head section__head--left" data-reveal>
+            <span class="orn orn--light"></span>
+            <h2 id="pasos-titulo" data-texto="pasos.titulo"></h2>
+            <p data-texto="pasos.intro"></p>
+          </div>
+          <ol class="steps" id="lista-pasos"></ol>
+        </div>
+        <div class="steps-split__photo photo" data-reveal><img data-imagen="pasos.imagen" loading="lazy" decoding="async"></div>
+      </div>
+    </section>
+
+    <!-- Quiénes somos: en celular es un carrusel con tiempo -->
+    <section class="section" id="nosotros" aria-labelledby="nosotros-titulo">
+      <div class="wrap">
+        <div class="carousel carousel--cards carousel--about" data-carousel data-etiqueta="Quiénes somos, misión y visión" data-reveal>
+          <div class="carousel__stage" id="nosotros-escenario">
+            <button class="carousel__arrow carousel__arrow--prev" type="button" data-carousel-prev aria-label="Anterior"><span data-icono="izq"></span></button>
+            <button class="carousel__arrow carousel__arrow--next" type="button" data-carousel-next aria-label="Siguiente"><span data-icono="der"></span></button>
+          </div>
+          <div class="carousel__bar"><div class="carousel__dots"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nuestro equipo -->
+    <section class="section section--black" id="equipo" aria-labelledby="equipo-titulo">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <span class="orn orn--light"></span>
+          <h2 id="equipo-titulo" data-texto="equipo.titulo"></h2>
+          <p data-texto="equipo.intro"></p>
+        </div>
+        <div class="team" id="equipo-lista"></div>
+      </div>
+    </section>
+
+    <!-- Valores: en celular, foto en franja y tarjetas en carrusel -->
+    <section class="section section--tint" id="valores" aria-labelledby="valores-titulo">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <span class="orn"></span>
+          <h2 id="valores-titulo" data-texto="valores.titulo"></h2>
+          <p data-texto="valores.intro"></p>
+        </div>
+        <div class="values">
+          <div class="values__photo photo" data-reveal><img data-imagen="valores.imagen" loading="lazy" decoding="async"></div>
+          <div class="carousel carousel--cards carousel--values" data-carousel data-etiqueta="Nuestros valores" data-reveal>
+            <div class="carousel__stage" id="valores-escenario">
+              <button class="carousel__arrow carousel__arrow--prev" type="button" data-carousel-prev aria-label="Anterior"><span data-icono="izq"></span></button>
+              <button class="carousel__arrow carousel__arrow--next" type="button" data-carousel-next aria-label="Siguiente"><span data-icono="der"></span></button>
+            </div>
+            <div class="carousel__bar"><div class="carousel__dots"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sedes -->
+    <section class="section" id="sedes" aria-labelledby="sedes-titulo">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <span class="orn"></span>
+          <h2 id="sedes-titulo"></h2>
+          <p data-texto="sedes.intro"></p>
+        </div>
+        <div class="sedes" data-reveal>
+          <div class="sedes__side">
+            <ul class="sedes__list" id="sedes-lista"></ul>
+            <div class="sedes__aviso">
+              <h3 data-texto="sedes.avisoTitulo"></h3>
+              <p data-texto="sedes.avisoTexto"></p>
+              <a class="btn btn--wa btn--sm" href="#contacto" data-whatsapp><span data-icono="chat"></span><span data-texto="portada.botonWhatsApp"></span></a>
+            </div>
+          </div>
+          <div class="sedes__map-wrap">
+            <div class="sedes__map">
+              <iframe id="sedes-mapa" title="Mapa de la sede" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <span class="sedes__chip" id="sedes-chip"></span>
+            </div>
+            <div class="sedes__foot">
+              <p id="sedes-nota"></p>
+              <a class="btn btn--primary btn--sm" id="sedes-abrir" href="#" target="_blank" rel="noopener">Abrir en Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reseñas: tres a la vez en ordenador, dos en tableta, carrusel en celular -->
+    <section class="section section--tint" id="resenas" aria-labelledby="resenas-titulo">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <span class="orn"></span>
+          <h2 id="resenas-titulo" data-texto="resenas.titulo"></h2>
+          <p data-texto="resenas.intro"></p>
+        </div>
+        <div class="carousel carousel--cards carousel--reviews" data-carousel data-etiqueta="Reseñas de clientes" data-reveal>
+          <div class="carousel__stage" id="resenas-escenario">
+            <button class="carousel__arrow carousel__arrow--prev" type="button" data-carousel-prev aria-label="Anterior"><span data-icono="izq"></span></button>
+            <button class="carousel__arrow carousel__arrow--next" type="button" data-carousel-next aria-label="Siguiente"><span data-icono="der"></span></button>
+          </div>
+          <div class="carousel__bar"><div class="carousel__dots"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section section--black section--contact" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <span class="orn orn--light"></span>
+          <h2 id="contacto-titulo" data-texto="contacto.titulo"></h2>
+          <p data-texto="contacto.intro"></p>
+        </div>
+        <form class="form-card" id="formulario" novalidate data-reveal>
+          <div class="form-grid">
+            <div class="field">
+              <label for="f-nombre">Nombre y apellido</label>
+              <input id="f-nombre" name="nombre" type="text" autocomplete="name" required>
+              <p class="field__error" id="e-nombre" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-telefono">Teléfono</label>
+              <input id="f-telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required>
+              <p class="field__error" id="e-telefono" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Correo electrónico (opcional)</label>
+              <input id="f-email" name="email" type="email" autocomplete="email">
+              <p class="field__error" id="e-email" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-area">Área de su consulta</label>
+              <select id="f-area" name="area" required></select>
+              <p class="field__error" id="e-area" hidden></p>
+            </div>
+            <div class="field field--wide">
+              <label for="f-mensaje">Cuéntenos brevemente su caso</label>
+              <textarea id="f-mensaje" name="mensaje" rows="4" required></textarea>
+              <p class="field__error" id="e-mensaje" hidden></p>
+            </div>
+            <div class="field-trap" aria-hidden="true">
+              <label for="f-web">No llenar este campo</label>
+              <input id="f-web" name="_honey" type="text" tabindex="-1" autocomplete="off">
+            </div>
+          </div>
+          <button class="btn btn--primary btn--center" type="submit" id="form-enviar" data-texto="portada.botonPrincipal"></button>
+          <p class="form-status" id="form-estado" role="status" aria-live="polite" hidden></p>
+          <div class="form-alt">
+            <p class="form-alt__line"><span>o escríbanos directamente</span></p>
+            <a class="btn btn--wa" href="#contacto" data-whatsapp><span data-icono="chat"></span><span data-texto="portada.botonWhatsApp"></span></a>
+            <ul class="contact__list" id="contacto-lista"></ul>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <img src="logo/logo-blanco.png" alt="" width="192" height="156" loading="lazy">
+        <p><strong data-texto="centro.nombre"></strong><span data-texto="centro.ciudad"></span></p>
+      </div>
+      <div class="footer__notes">
+        <p><span id="pie-anio"></span> <span data-texto="centro.nombre"></span></p>
+        <p data-texto="centro.creditoFotos"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp y aviso breve -->
+  <a class="wa-float" href="#contacto" data-whatsapp aria-label="Escribir por WhatsApp">
+    <span data-icono="chat"></span><span class="wa-float__text">WhatsApp</span>
+  </a>
+  <div class="toast" id="aviso" role="status" aria-live="polite"></div>
+</body>
+</html>
